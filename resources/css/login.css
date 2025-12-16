@@ -1,0 +1,116 @@
+:root {
+    --blue-bg: #003B94;
+    --card-bg: #E8EEF7;
+    --green: #22A63B;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--blue-bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+    overflow: hidden;
+}
+
+/* Judul */
+.title {
+    text-align: center;
+    color: white;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+/* Card login */
+.login-box {
+    width: 350px;
+    background: var(--card-bg);
+    padding: 30px 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    position: relative;
+}
+
+/* Input Group */
+.input-group {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.input-group .icon {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    color: #003B94;
+    font-size: 18px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 12px 12px 40px;
+    border-radius: 8px;
+    border: 1px solid #cfd7e4;
+    outline: none;
+    background: white;
+    font-size: 15px;
+    transition: border 0.2s;
+}
+
+.input-group input:focus {
+    border: 1px solid #003B94;
+}
+
+/* Forgot Password */
+.forgot {
+    font-size: 13px;
+    text-decoration: none;
+    color: #003B94;
+    font-weight: 600;
+    display: block;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    text-align: right;
+}
+
+/* Button */
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: var(--green);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-login:hover {
+    background: #1d8a33;
+}
+
+/* Register */
+.register {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #003B94;
+}
+
+.register a {
+    color: #003B94;
+    font-weight: 700;
+    text-decoration: none;
+}

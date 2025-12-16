@@ -1,0 +1,92 @@
+:root {
+    --blue-bg: #003B94;
+    --card-bg: #E0E6F0;
+    --green: #22A63B;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--blue-bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* FIX: wrapper agar tidak meluber */
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 20px;
+}
+
+.title {
+    text-align: center;
+    color: white;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.register-box {
+    width: 100%;
+    background: var(--card-bg);
+    padding: 35px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group .icon {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    color: #003b94;
+    font-size: 18px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 12px 12px 45px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    background: white;
+    font-size: 15px;
+    box-sizing: border-box; /* FIX penting agar tidak meluber */
+}
+
+.btn-register {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    background: var(--green);
+    border: none;
+    color: white;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-register:hover {
+    background: #1d8a33;
+}
+
+.login {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.login a {
+    color: #003B94;
+    font-weight: 700;
+    text-decoration: none;
+}
